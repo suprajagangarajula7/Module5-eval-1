@@ -1,6 +1,6 @@
 import express from "express";
-import supabase from "../supabaseClient";
-import validateEnrollment from "../middleware/validateEnrollment";
+import supabase from "../supabaseClient.js";
+import validateEnrollment from "../middleware/validateEnrollment.js";
 
 const router= express.Router();
 

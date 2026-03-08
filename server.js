@@ -2,8 +2,8 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 
-import logger from "./middleware/logger";
-import courseRoutes from "./routes/course"
+import logger from "./middleware/logger.js";
+import courseRoutes from "./routes/course.js"
 
 dotenv.config();
 
